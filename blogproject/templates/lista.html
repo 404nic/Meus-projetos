@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog</title>
+</head>
+<body>
+
+    <h1>📝 Meu Blog</h1>
+
+    {% for post in posts %}
+        <div>
+            <h2>{{ post.titulo }}</h2>
+            <p>{{ post.conteudo }}</p>
+            <small>{{ post.data_publicacao }}</small>
+            <hr>
+        </div>
+    {% empty %}
+        <p>Nenhum post ainda 😢</p>
+    {% endfor %}
+
+</body>
+</html>
